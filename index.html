@@ -24,7 +24,51 @@
   >
   <body>
     <header class="site-header">
-      <!-- Nawigacja -->
+      <nav
+        class="navbar navbar-expand-lg navbar-dark container"
+        aria-label="Menu główne"
+      >
+        <a class="navbar-brand logo" href="index.html">
+          <img src="img/Logo/Logo poziomo.png" alt="Jubiler Krakowski" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Strona główna</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="oferta.html">Oferta</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontakt.html">Kontakt</a>
+            </li>
+          </ul>
+          <div class="font-switcher" role="group" aria-label="Rozmiar tekstu">
+            <button type="button" data-size="100" aria-pressed="true">A</button>
+            <button type="button" data-size="115" aria-pressed="false">
+              A+
+            </button>
+            <button type="button" data-size="130" aria-pressed="false">
+              A++
+            </button>
+          </div>
+        </div>
+      </nav>
     </header>
     <main id="main">
       <!-- Sekcje -->
