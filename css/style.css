@@ -211,16 +211,19 @@ button:focus-visible {
   gap: 0.9rem;
 }
 
-.hero-image {
+.hero-image,
+.repair-image {
   position: relative;
 }
-.hero-image img {
+.hero-image img,
+.repair-image img {
   position: relative;
   z-index: 1;
   width: 100%;
 }
 
-.hero-image::before {
+.hero-image::before,
+.repair-image::before {
   content: "";
   position: absolute;
   inset: -10%;
@@ -433,6 +436,84 @@ button:focus-visible {
   color: #8a8a8a;
 }
 
+/* Podstrona oferta */
+.page-header {
+  background: var(--black);
+  color: var(--white);
+  padding: 3rem 0 5rem;
+}
+.page-header h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin: 0;
+}
+
+.offer-page {
+  background: var(--light);
+}
+
+button.offer-link {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+/* Naprawa */
+.repair {
+  background: var(--black);
+  color: var(--white);
+  padding: 7rem 0;
+}
+.repair .section-title {
+  color: var(--white);
+}
+.repair-img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.repair-lead {
+  color: #9a9a9a;
+  max-width: 48ch;
+}
+
+.repair-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 2.5rem;
+  border-top: 1px solid #222;
+}
+.repair-list li {
+  position: relative;
+  padding: 0.9rem 0 0.9rem 1.75rem;
+  border-bottom: 1px solid #222;
+}
+.repair-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--gold);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+/* Modal */
+.offer-modal {
+  background: var(--card);
+  color: #ccc;
+  border: 1px solid #2a2a2a;
+}
+.offer-modal .modal-header,
+.offer-modal .modal-footer {
+  border-color: #2a2a2a;
+}
+.offer-modal .modal-title {
+  color: var(--white);
+  font-size: 1.75rem;
+}
+
 /* Responsywność */
 
 /* KOMPUTER - od 992px */
@@ -458,7 +539,8 @@ button:focus-visible {
   .about,
   .offer,
   .reviews,
-  .cta {
+  .cta,
+  .repair {
     padding: 4.5rem 0;
   }
 

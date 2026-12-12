@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oferta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Pobranie czcionki Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a href="#main" class="visually-hidden-focusable skip-link"
+      >Przejdź do treści</a
+    >
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Menu główne">
+        <div class="container">
+          <a class="navbar-brand logo" href="index.html">
+            <img src="img/logo/logo-poziomo.png" alt="Jubiler Krakowski" />
+          </a>
+
+          <div
+            class="font-switcher ms-auto ms-lg-0 order-lg-last"
+            role="group"
+            aria-label="Rozmiar tekstu"
+          >
+            <button type="button" data-size="100" aria-pressed="true">A</button>
+            <button type="button" data-size="115" aria-pressed="false">
+              A+
+            </button>
+            <button type="button" data-size="130" aria-pressed="false">
+              A++
+            </button>
+          </div>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Strona główna</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="oferta.html"
+                  >Oferta</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="kontakt.html">Kontakt</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="page-header">
+        <div class="container">
+          <h1>Oferta</h1>
+        </div>
+      </section>
+
+      <section class="offer offer-page">
+        <div class="container">
+          <h2 class="section-title text-center">Sprawdź naszą ofertę</h2>
+
+          <div class="offer-grid">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/zamowienie.webp"
+                  alt="Złota bransoleta wykonana na zamówienie"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Biżuteria na zamówienie</h3>
+                <p>
+                  Od pierwszego szkicu po gotowy egzemplarz, dopasowany do
+                  Twojej dłoni i historii.
+                </p>
+                <a href="kontakt.html" class="offer-link"
+                  >Skontaktuj się z nami</a
+                >
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/naprawa.png"
+                  alt="Złota obrączka po naprawie"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Naprawa biżuterii</h3>
+                <p>
+                  Lutowanie, zmiana rozmiaru, wymiana zapięć i oprawianie
+                  kamieni. Drobne naprawy od ręki.
+                </p>
+                <a href="#naprawa" class="offer-link">Dowiedz się więcej</a>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/pierscionek.png"
+                  alt="Złoty pierścionek z niebieskim kamieniem"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Pierścionki</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Pierścionki zaręczynowe i okolicznościowe ze złota i srebra. Pomożemy dobrać kamień, rozmiar i wzór."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/obraczka.png"
+                  alt="Para złotych obrączek ślubnych"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Obrączki</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Obrączki ślubne w różnych profilach i szerokościach. Możliwe grawerowanie i wykonanie z powierzonego złota."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/naszyjnik.png"
+                  alt="Złoty naszyjnik z zawieszką"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Naszyjniki</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Łańcuszki i naszyjniki o różnych splotach i długościach, także z zawieszkami."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/kolczyki324234.png"
+                  alt="Złote kolczyki z kamieniami"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Kolczyki</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Kolczyki na co dzień i na wyjątkowe okazje, ze złota i srebra, z kamieniami lub bez."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="img/oferta/bransoleta.png" alt="Złota bransoletka" />
+              </div>
+              <div class="offer-body">
+                <h3>Bransoletki</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Bransoletki łańcuszkowe i sztywne. Skrócimy lub dopasujemy długość do nadgarstka."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/oferta/zawieszka.png"
+                  alt="Złota przywieszka z kamieniem"
+                />
+              </div>
+              <div class="offer-body">
+                <h3>Przywieszki</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Przywieszki z inicjałami, symbolami i kamieniami, także jako prezent na pamiątkę."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="img/oferta/krzyzyk.png" alt="Złoty krzyżyk" />
+              </div>
+              <div class="offer-body">
+                <h3>Dewocjonalia</h3>
+                <button
+                  type="button"
+                  class="offer-link"
+                  data-bs-toggle="modal"
+                  data-bs-target="#offerModal"
+                  data-text="Krzyżyki, medaliki i inne dewocjonalia, idealne na chrzest i komunię."
+                >
+                  Zobacz więcej
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="repair" id="naprawa">
+        <div class="container">
+          <div class="row align-items-center gx-4 gy-5">
+            <div class="col-lg-6">
+              <div class="repair-image">
+                <img
+                  id="repairRing"
+                  src="img/animacja-naprawa/animacja(1).webp"
+                  alt="Srebrny sygnet po renowacji"
+                  class="repair-img"
+                />
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <h2 class="section-title">Naprawa biżuterii</h2>
+              <p class="repair-lead">
+                Pęknięta obrączka, wypadnięty kamień, zepsute zapięcie
+                łańcuszka? Przywracamy biżuterii kształt i blask. Wiele drobnych
+                napraw wykonujemy na miejscu, w kilka minut.
+              </p>
+              <ul class="repair-list">
+                <li>Lutowanie i łączenie pęknięć</li>
+                <li>Zmiana rozmiaru obrączek i pierścionków</li>
+                <li>Wymiana zapięć i ogniw w łańcuszkach</li>
+                <li>Oprawianie i osadzanie kamieni</li>
+                <li>Czyszczenie i polerowanie</li>
+              </ul>
+              <a href="kontakt.html" class="btn-gold">Skontaktuj się z nami</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <!-- Kolumna 1 -->
+        <div class="footer-logo">
+          <a href="index.html">
+            <img
+              src="img/logo/logo-pionowo.png"
+              alt="Jubiler Krakowski - strona główna"
+            />
+          </a>
+        </div>
+
+        <!-- Kolumna 2 -->
+        <nav class="footer-col" aria-label="Nawigacja w stopce">
+          <h2 class="footer-title">Nawigacja</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="oferta.html">Oferta</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+
+        <!-- Kolumna 3 -->
+        <div class="footer-col">
+          <h2 class="footer-title">Kontakt</h2>
+          <address class="footer-list">
+            <a href="tel:+48123456789">123 456 789</a>
+            <a href="mailto:jubiler@mail.com">jubiler@mail.com</a>
+            <span>Jubilerska 5, Kraków</span>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>Created by Kacper Majda</p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal fade"
+      id="offerModal"
+      tabindex="-1"
+      aria-labelledby="offerModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content offer-modal">
+          <div class="modal-header">
+            <h2 class="modal-title" id="offerModalTitle"></h2>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Zamknij"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="row align-items-center g-4">
+              <div class="col-md-5 text-center">
+                <img id="offerModalImg" src="" alt="" class="img-fluid" />
+              </div>
+              <div class="col-md-7">
+                <p id="offerModalText"></p>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <a href="kontakt.html" class="btn-gold">Zapytaj o wycenę</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
