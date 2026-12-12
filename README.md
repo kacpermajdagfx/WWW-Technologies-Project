@@ -1,8 +1,9 @@
 # WWW-Technologies-Project
 
-Projekt indywidualny – Techniki WWW - Strona internetowa pracowni jubilerskiej. Zawiera informacje o pracowni, prezentacje oferty, formularz kontaktowy
+Projekt indywidualny - Techniki WWW - Strona internetowa pracowni jubilerskiej. Zawiera informacje o pracowni, prezentacje oferty, formularz kontaktowy
 
 Podgląd strony: https://kacpermajdagfx.github.io/WWW-Technologies-Project/
+
 Mockupy strony znajdują się w folderze mockups
 
 ## Podstrony
