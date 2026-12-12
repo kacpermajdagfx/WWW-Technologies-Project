@@ -7,9 +7,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Pobranie czcionki Inter -->
+    <!-- Czcionki: Cormorant, Inter -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
       rel="stylesheet"
     />
     <!-- Bootstrap -->
@@ -25,6 +25,7 @@
     <a href="#main" class="visually-hidden-focusable skip-link"
       >Przejdź do treści</a
     >
+    <!-- Nawigacja -->
     <header class="site-header">
       <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Menu główne">
         <div class="container">
@@ -32,6 +33,7 @@
             <img src="img/logo/logo-poziomo.png" alt="Jubiler Krakowski" />
           </a>
 
+          <!-- Powiększanie tekstu -->
           <div
             class="font-switcher ms-auto ms-lg-0 order-lg-last"
             role="group"
@@ -79,6 +81,7 @@
         </div>
       </nav>
     </header>
+    <!-- Tytuł strony -->
     <main id="main">
       <section class="page-header">
         <div class="container">
@@ -86,6 +89,7 @@
         </div>
       </section>
 
+      <!-- Kafelki ofert i otwierany modal -->
       <section class="offer offer-page">
         <div class="container">
           <h2 class="section-title text-center">Sprawdź naszą ofertę</h2>
@@ -271,9 +275,11 @@
         </div>
       </section>
 
+      <!-- Sekcja Naprawy -->
       <section class="repair" id="naprawa">
         <div class="container">
           <div class="row align-items-center gx-4 gy-5">
+            <!-- Lewa kolumna pierścionek-->
             <div class="col-lg-6">
               <div class="repair-image">
                 <img
@@ -285,6 +291,7 @@
               </div>
             </div>
 
+            <!-- Prawa kolumna tekst-->
             <div class="col-lg-6">
               <h2 class="section-title">Naprawa biżuterii</h2>
               <p class="repair-lead">
@@ -305,9 +312,11 @@
         </div>
       </section>
     </main>
+
+    <!-- Stopka -->
     <footer class="site-footer">
       <div class="container footer-grid">
-        <!-- Kolumna 1 -->
+        <!-- Kolumna 1 logo-->
         <div class="footer-logo">
           <a href="index.html">
             <img
@@ -317,7 +326,7 @@
           </a>
         </div>
 
-        <!-- Kolumna 2 -->
+        <!-- Kolumna 2 linki -->
         <nav class="footer-col" aria-label="Nawigacja w stopce">
           <h2 class="footer-title">Nawigacja</h2>
           <ul class="footer-list">
@@ -327,7 +336,7 @@
           </ul>
         </nav>
 
-        <!-- Kolumna 3 -->
+        <!-- Kolumna 3 kontak-->
         <div class="footer-col">
           <h2 class="footer-title">Kontakt</h2>
           <address class="footer-list">
@@ -345,6 +354,7 @@
       </div>
     </footer>
 
+    <!-- Modal do otwierania wszystkich kafelków -->
     <div
       class="modal fade"
       id="offerModal"

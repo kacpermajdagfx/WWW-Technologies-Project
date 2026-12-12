@@ -7,10 +7,13 @@
   --light: #eaeaea;
   --white: #fff;
   --text: #3a3a3a;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
 }
 
+/* czcionka i kolor dziedziczą wszystkie elementy */
 body {
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.6;
   color: var(--text);
@@ -20,10 +23,12 @@ body {
 h1,
 h2,
 h3 {
-  font-weight: 300;
-  letter-spacing: -0.02em;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
+/* obwódka przy poruszaniu się klawiaturą */
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--gold);
@@ -34,11 +39,13 @@ button:focus-visible {
 .about,
 .offer,
 .reviews,
-.cta {
+.cta,
+.contact {
   padding: 7rem 0;
 }
 .about,
-.reviews {
+.reviews,
+.contact {
   background: var(--light);
 }
 .offer {
@@ -58,7 +65,7 @@ button:focus-visible {
   margin-bottom: 2rem;
 }
 .section-title {
-  font-weight: 400;
+  font-weight: 500;
   color: #111;
 }
 .offer .section-title,
@@ -69,6 +76,7 @@ button:focus-visible {
 /* małe złote etykiety wielkimi literami */
 .footer-title,
 .offer-link {
+  font-family: var(--font-body);
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.15em;
@@ -88,6 +96,7 @@ button:focus-visible {
 /* przyciski */
 .btn-gold,
 .btn-outline {
+  border: 0;
   padding: 0.9rem 1.75rem;
   border-radius: 6px;
   font-size: 0.8rem;
@@ -139,6 +148,7 @@ button:focus-visible {
   color: var(--gold);
 }
 
+/* hamburger */
 .navbar-toggler {
   border-color: rgba(196, 169, 124, 0.5);
 }
@@ -177,6 +187,7 @@ button:focus-visible {
   height: 180vh;
 }
 
+/* treść stoi w miejscu, gdy przewijamy hero */
 .hero-sticky {
   position: sticky;
   top: 0;
@@ -211,6 +222,7 @@ button:focus-visible {
   gap: 0.9rem;
 }
 
+/* pierścionki w hero i naprawie */
 .hero-image,
 .repair-image {
   position: relative;
@@ -222,6 +234,7 @@ button:focus-visible {
   width: 100%;
 }
 
+/* złota poświata za pierścionkiem */
 .hero-image::before,
 .repair-image::before {
   content: "";
@@ -240,6 +253,7 @@ button:focus-visible {
   margin-bottom: 1.25rem;
 }
 
+/* zdjęcie jest zbyt wysokie, więc przyciąłem je do kadru */
 .about-img {
   display: block;
   width: 100%;
@@ -295,7 +309,7 @@ button:focus-visible {
   color: #bdbdbd;
 }
 .offer-body h3 {
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 400;
   color: var(--white);
   margin-bottom: 0.6rem;
@@ -345,6 +359,8 @@ button:focus-visible {
 .reviews .carousel-control-next:hover {
   opacity: 1;
 }
+
+/* domyślnie białe, więc trzeba zmienić*/
 .reviews .carousel-control-prev-icon,
 .reviews .carousel-control-next-icon {
   filter: invert(1);
@@ -451,6 +467,7 @@ button:focus-visible {
   background: var(--light);
 }
 
+/* przycisk otwierający modal */
 button.offer-link {
   background: none;
   border: 0;
@@ -488,6 +505,8 @@ button.offer-link {
   padding: 0.9rem 0 0.9rem 1.75rem;
   border-bottom: 1px solid #222;
 }
+
+/* złoty romb zamiast kropki */
 .repair-list li::before {
   content: "";
   position: absolute;
@@ -514,10 +533,84 @@ button.offer-link {
   font-size: 1.75rem;
 }
 
+/* Kontakt - podstrona */
+.contact-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4rem;
+  background: var(--white);
+  border-radius: 16px;
+}
+
+.contact-label,
+.contact-form .form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+}
+
+.contact-lead {
+  max-width: 40ch;
+}
+
+/* dane kontaktowe z liniami między nimi */
+.contact-info > div {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #ddd;
+}
+.contact-info > div:first-child {
+  border-top: 1px solid #ddd;
+}
+.contact-info a,
+.contact-info span:not(.contact-label) {
+  font-size: 1.15rem;
+  color: #111;
+  text-decoration: none;
+  transition: color 0.25s;
+}
+.contact-info a:hover {
+  color: var(--gold-dark);
+}
+
+/* formularz */
+.contact-form {
+  margin-top: 3.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid #ddd;
+}
+.contact-form h3 {
+  font-size: 1.75rem;
+  color: #111;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  padding: 0.8rem 1rem;
+  border-color: #d0d0d0;
+  border-radius: 6px;
+}
+
+/* złota ramka */
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(196, 169, 124, 0.25);
+}
+.contact-form .form-check-input:checked {
+  background-color: var(--gold-dark);
+  border-color: var(--gold-dark);
+}
+
 /* Responsywność */
 
 /* KOMPUTER - od 992px */
 @media (min-width: 992px) {
+  /* kreska oddzielająca przełączniki od menu */
   .font-switcher {
     margin-right: 0;
     margin-left: 1.5rem;
@@ -528,6 +621,7 @@ button.offer-link {
 
 /* TABLET - do 991px */
 @media (max-width: 991px) {
+  /* rozwinięte menu */
   .navbar-nav {
     padding-top: 1rem;
   }
@@ -540,7 +634,8 @@ button.offer-link {
   .offer,
   .reviews,
   .cta,
-  .repair {
+  .repair,
+  .contact {
     padding: 4.5rem 0;
   }
 
@@ -570,7 +665,7 @@ button.offer-link {
 
   .review-card {
     padding: 2rem 1.5rem;
-    margin: 0 2.5rem;
+    margin: 0 2.5rem; /* miejsce na strzałki */
   }
   .review-card blockquote p {
     font-size: 1rem;
@@ -587,6 +682,9 @@ button.offer-link {
   }
   .footer-bottom p {
     text-align: center;
+  }
+  .contact-card {
+    padding: 2.5rem 1.5rem;
   }
 }
 
